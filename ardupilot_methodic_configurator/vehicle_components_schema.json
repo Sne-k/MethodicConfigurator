@@ -66,6 +66,10 @@
         "GNSS Receiver": {
           "$ref": "#/definitions/connectionComponent",
           "description": "Global Navigation Satellite System receiver for positioning"
+        },
+        "Rangefinder": {
+          "$ref": "#/definitions/connectionComponent",
+          "description": "Distance sensor, configured as the first ArduPilot rangefinder (RNGFND1)"
         }
       },
       "additionalProperties": false,
