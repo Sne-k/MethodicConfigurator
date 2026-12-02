@@ -1380,6 +1380,10 @@ class TestVehicleComponents:
         assert "ESC" in components
         assert "Motors" in components
         assert "GNSS Receiver" in components
+        assert components["Rangefinder"] == {
+            "Product": {"Manufacturer": "", "Model": ""},
+            "FC Connection": {"Type": "None", "Protocol": "None"},
+        }
 
         # Verify existing component was preserved but cleared
         assert "Flight Controller" in components
